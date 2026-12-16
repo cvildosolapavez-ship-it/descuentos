@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T01:44-03:00",
+  "actualizado": "2026-12-16T16:52-03:00",
   "descuentos": [
     {
       "id": 0,
@@ -27064,6 +27064,36 @@
       "id": 740
     },
     {
+      "shop": "B685 4e94 a705 b1c6c58ca849",
+      "cat": "otros",
+      "bank": "falabella",
+      "pct": 20,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cond": "20% dcto Perfumes de Falabella.com Vendidos por Falabella Nuevo Todos los días Descubre un Beneficio Cada día",
+      "perLitre": false,
+      "upTo": false,
+      "loc": "",
+      "vig": "",
+      "url": "https://www.bancofalabella.cl/descuentos/todos",
+      "horario": "",
+      "dir": [],
+      "desc": "",
+      "web": "",
+      "regs": [],
+      "origen": "scraper",
+      "leido": "2026-12-16",
+      "lugares": [],
+      "id": 741
+    },
+    {
       "shop": "Entradas para Eliseo e-Karts en Santiago",
       "cat": "entretenimiento",
       "bank": "falabella",
@@ -27091,7 +27121,31 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 741
+      "id": 742
+    },
+    {
+      "shop": "Día D Carnes, Vinos y Cerveza",
+      "cat": "comida",
+      "bank": "falabella",
+      "pct": 40,
+      "days": [
+        3
+      ],
+      "cond": "Aprovecha todos los miércoles Hoy Hasta 40% descuento",
+      "perLitre": false,
+      "upTo": true,
+      "loc": "",
+      "vig": "",
+      "url": "https://www.bancofalabella.cl/descuentos/restaurantes",
+      "horario": "",
+      "dir": [],
+      "desc": "",
+      "web": "",
+      "regs": [],
+      "origen": "scraper",
+      "leido": "2026-12-16",
+      "lugares": [],
+      "id": 743
     },
     {
       "shop": "Sodimac Klimber",
@@ -27115,7 +27169,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 742
+      "id": 744
     },
     {
       "shop": "Preventa Exclusiva de Luis Miguel en Chile",
@@ -27145,37 +27199,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 743
-    },
-    {
-      "shop": "Navidad Sodimac",
-      "cat": "otros",
-      "bank": "falabella",
-      "pct": 50,
-      "days": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "cond": "Sólo pagando con CMR Todos los días 50% de ahorro",
-      "perLitre": false,
-      "upTo": false,
-      "loc": "",
-      "vig": "",
-      "url": "https://www.bancofalabella.cl/descuentos/todos",
-      "horario": "",
-      "dir": [],
-      "desc": "",
-      "web": "",
-      "regs": [],
-      "origen": "scraper",
-      "leido": "2026-12-16",
-      "lugares": [],
-      "id": 744
+      "id": 745
     },
     {
       "shop": "Dmng Nikkei",
@@ -27199,7 +27223,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 745
+      "id": 746
     },
     {
       "shop": "Casa Rocoto",
@@ -27223,7 +27247,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 746
+      "id": 747
     },
     {
       "shop": "La Maestranza",
@@ -27248,7 +27272,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 747
+      "id": 748
     },
     {
       "shop": "Bar La Santoria",
@@ -27277,7 +27301,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 748
+      "id": 749
     },
     {
       "shop": "De Barrio",
@@ -27304,7 +27328,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 749
+      "id": 750
     },
     {
       "shop": "Vapiano",
@@ -27332,7 +27356,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 750
+      "id": 751
     },
     {
       "shop": "Barra Olivo",
@@ -27356,7 +27380,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 751
+      "id": 752
     },
     {
       "shop": "Paris Texas",
@@ -27383,7 +27407,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 752
+      "id": 753
     },
     {
       "shop": "Vendetta",
@@ -27410,7 +27434,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 753
+      "id": 754
     },
     {
       "shop": "Tigre Bravo",
@@ -27435,7 +27459,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 754
+      "id": 755
     },
     {
       "shop": "Danes",
@@ -27460,7 +27484,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 755
+      "id": 756
     },
     {
       "shop": "Exo",
@@ -27488,7 +27512,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 756
+      "id": 757
     },
     {
       "shop": "Berlin doner",
@@ -27513,7 +27537,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 757
+      "id": 758
     },
     {
       "shop": "Cantina Montt",
@@ -27538,7 +27562,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 758
+      "id": 759
     },
     {
       "shop": "Cantina Varas",
@@ -27567,7 +27591,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 759
+      "id": 760
     },
     {
       "shop": "Kento",
@@ -27596,7 +27620,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 760
+      "id": 761
     },
     {
       "shop": "Miscelaneo",
@@ -27621,7 +27645,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 761
+      "id": 762
     },
     {
       "shop": "Kato",
@@ -27650,7 +27674,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 762
+      "id": 763
     },
     {
       "shop": "Hijo del Sol",
@@ -27675,7 +27699,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 763
+      "id": 764
     },
     {
       "shop": "Kila Cafe",
@@ -27699,7 +27723,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 764
+      "id": 765
     },
     {
       "shop": "Badass",
@@ -27728,7 +27752,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 765
+      "id": 766
     },
     {
       "shop": "Barra Chalaca",
@@ -27758,7 +27782,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 766
+      "id": 767
     },
     {
       "shop": "Ekeko",
@@ -27788,7 +27812,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 767
+      "id": 768
     },
     {
       "shop": "El Bodegon",
@@ -27818,7 +27842,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 768
+      "id": 769
     },
     {
       "shop": "El Japones",
@@ -27848,7 +27872,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 769
+      "id": 770
     },
     {
       "shop": "Enrique Tomas",
@@ -27878,7 +27902,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 770
+      "id": 771
     },
     {
       "shop": "Frida",
@@ -27908,7 +27932,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 771
+      "id": 772
     },
     {
       "shop": "Jalisco",
@@ -27938,7 +27962,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 772
+      "id": 773
     },
     {
       "shop": "Kairos Garden",
@@ -27963,7 +27987,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 773
+      "id": 774
     },
     {
       "shop": "Restaurante Presencial. Revisa",
@@ -27993,7 +28017,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 774
+      "id": 775
     },
     {
       "shop": "Fuente Suiza",
@@ -28023,7 +28047,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 775
+      "id": 776
     },
     {
       "shop": "La Piazza",
@@ -28053,7 +28077,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 776
+      "id": 777
     },
     {
       "shop": "La Sanguchera",
@@ -28083,7 +28107,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 777
+      "id": 778
     },
     {
       "shop": "Mamma Mia",
@@ -28113,7 +28137,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 778
+      "id": 779
     },
     {
       "shop": "Meson Marinero",
@@ -28143,7 +28167,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 779
+      "id": 780
     },
     {
       "shop": "Mila",
@@ -28173,7 +28197,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 780
+      "id": 781
     },
     {
       "shop": "Muu Grill",
@@ -28203,7 +28227,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 781
+      "id": 782
     },
     {
       "shop": "Panchita",
@@ -28233,7 +28257,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 782
+      "id": 783
     },
     {
       "shop": "Take a Wok",
@@ -28263,7 +28287,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 783
+      "id": 784
     },
     {
       "shop": "Tanta",
@@ -28293,7 +28317,7 @@
       "origen": "scraper",
       "leido": "2026-12-16",
       "lugares": [],
-      "id": 784
+      "id": 785
     },
     {
       "shop": "Sushi burger home",
@@ -28304,37 +28328,6 @@
         3
       ],
       "cond": "Dcto en Restaurante Presencial en Viña del Mar y Reñaca Hoy Hasta 40% Sin Tope",
-      "perLitre": false,
-      "upTo": true,
-      "loc": "Viña del Mar",
-      "vig": "",
-      "url": "https://www.bancofalabella.cl/descuentos/restaurantes",
-      "horario": "",
-      "dir": [],
-      "desc": "",
-      "web": "",
-      "regs": [
-        "valparaiso"
-      ],
-      "origen": "scraper",
-      "leido": "2026-12-16",
-      "lugares": [
-        [
-          "Viña del Mar",
-          "valparaiso"
-        ]
-      ],
-      "id": 785
-    },
-    {
-      "shop": "Sushihome",
-      "cat": "comida",
-      "bank": "falabella",
-      "pct": 40,
-      "days": [
-        4
-      ],
-      "cond": "Dcto en Restaurante Presencial en Reñaca Mañana Hasta 40% Sin Tope",
       "perLitre": false,
       "upTo": true,
       "loc": "Viña del Mar",
@@ -28401,7 +28394,7 @@
         5,
         6
       ],
-      "cond": "Hasta 50% de dcto. Aprovecha hasta $15.000 de dcto. en Mercado Libre, ingresando el cupón SECURITY15 y con tu Tarjeta One. Todos los días Ver Beneficio",
+      "cond": "Hasta 50% de dcto. Aprovecha hasta $30.000 de dcto. en Mercado Libre, ingresando el cupón SECURITY30 y con tu Tarjeta One. Todos los días Ver Beneficio",
       "perLitre": false,
       "upTo": true,
       "loc": "",
@@ -28505,37 +28498,6 @@
       "id": 791
     },
     {
-      "shop": "BIfe Sureño",
-      "cat": "comida",
-      "bank": "security",
-      "pct": 40,
-      "days": [
-        4
-      ],
-      "cond": "Gourmet 40% de descuento Los jueves, en tienda física con tu Tarjeta One. Los Ángeles. Jueves 40% de descuento",
-      "perLitre": false,
-      "upTo": false,
-      "loc": "Los Ángeles",
-      "vig": "",
-      "url": "https://personas.bancosecurity.cl/beneficios/gourmet/bife-sureno",
-      "horario": "",
-      "dir": [],
-      "desc": "",
-      "web": "",
-      "regs": [
-        "biobio"
-      ],
-      "origen": "scraper",
-      "leido": "2026-12-16",
-      "lugares": [
-        [
-          "Los Ángeles",
-          "biobio"
-        ]
-      ],
-      "id": 792
-    },
-    {
       "shop": "Amares",
       "cat": "entretenimiento",
       "bank": "security",
@@ -28568,6 +28530,37 @@
         [
           "Antofagasta",
           "antofagasta"
+        ]
+      ],
+      "id": 792
+    },
+    {
+      "shop": "BIfe Sureño",
+      "cat": "comida",
+      "bank": "security",
+      "pct": 40,
+      "days": [
+        4
+      ],
+      "cond": "Gourmet 40% de descuento Los jueves, en tienda física con tu Tarjeta One. Los Ángeles. Jueves 40% de descuento",
+      "perLitre": false,
+      "upTo": false,
+      "loc": "Los Ángeles",
+      "vig": "",
+      "url": "https://personas.bancosecurity.cl/beneficios/gourmet/bife-sureno",
+      "horario": "",
+      "dir": [],
+      "desc": "",
+      "web": "",
+      "regs": [
+        "biobio"
+      ],
+      "origen": "scraper",
+      "leido": "2026-12-16",
+      "lugares": [
+        [
+          "Los Ángeles",
+          "biobio"
         ]
       ],
       "id": 793
@@ -30924,6 +30917,37 @@
       "id": 866
     },
     {
+      "shop": "Kiara Nikkei",
+      "cat": "comida",
+      "bank": "ripley",
+      "pct": 50,
+      "days": [
+        3
+      ],
+      "cond": "Exclusivo Black Miércoles Nikkei 50% dcto R.M. (Lo Barnechea) Más información",
+      "perLitre": false,
+      "upTo": false,
+      "loc": "Lo Barnechea",
+      "vig": "",
+      "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+      "horario": "",
+      "dir": [],
+      "desc": "",
+      "web": "",
+      "regs": [
+        "rm"
+      ],
+      "origen": "scraper",
+      "leido": "2026-12-16",
+      "lugares": [
+        [
+          "Lo Barnechea",
+          "rm"
+        ]
+      ],
+      "id": 867
+    },
+    {
       "shop": "Uncle Fletch",
       "cat": "comida",
       "bank": "ripley",
@@ -30956,7 +30980,7 @@
           "rm"
         ]
       ],
-      "id": 867
+      "id": 868
     },
     {
       "shop": "Rustico",
@@ -30985,37 +31009,6 @@
         [
           "Punta Arenas",
           "magallanes"
-        ]
-      ],
-      "id": 868
-    },
-    {
-      "shop": "Kiara Nikkei",
-      "cat": "comida",
-      "bank": "ripley",
-      "pct": 50,
-      "days": [
-        3
-      ],
-      "cond": "Exclusivo Black Miércoles Nikkei 50% dcto R.M. (Lo Barnechea) Más información",
-      "perLitre": false,
-      "upTo": false,
-      "loc": "Lo Barnechea",
-      "vig": "",
-      "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-      "horario": "",
-      "dir": [],
-      "desc": "",
-      "web": "",
-      "regs": [
-        "rm"
-      ],
-      "origen": "scraper",
-      "leido": "2026-12-16",
-      "lugares": [
-        [
-          "Lo Barnechea",
-          "rm"
         ]
       ],
       "id": 869
